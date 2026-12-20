@@ -1,5 +1,6 @@
-# AB — Collaborative Mobile Robot System
-# AB 双机器人协作系统
+# Graduation Project — Coordination Timing and Task Efficiency in a Heterogeneous Two-Robot System
+
+# 毕业设计 — 异构双机器人系统中的协作时序与任务效率
 
 **MSc Creative Robotics · Creative Computing Institute · University of the Arts London (UAL)**  
 **2026 Graduation Project / 2026 毕业设计**
