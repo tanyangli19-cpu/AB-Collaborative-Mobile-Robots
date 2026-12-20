@@ -1,0 +1,7 @@
+{"event": "TRIAL_START", "t": 6731.421, "utc": "2026-11-22T09:43:01.538819+00:00", "trial_id": "S2P_02", "strategy": "S2_P_FINISH", "preposition_live": true}
+{"event": "A_MISSION_START", "t": 6742.984, "utc": "2026-11-22T09:43:13.101838+00:00"}
+{"event": "A_WORK_START", "t": 6743.968, "utc": "2026-11-22T09:43:14.085479+00:00", "a_start_xy": [163.34, 580.45], "target_xy": [419.01, 308.42]}
+{"event": "A_FAULT", "t": 6768.312, "utc": "2026-11-22T09:43:38.425898+00:00", "reason": "CONTROLLER/RETREAT FAULT - MANUAL INSPECTION"}
+{"event": "A_EXIT_INCOMPLETE", "t": 6768.687, "utc": "2026-11-22T09:43:38.806578+00:00", "reason": "CONTROLLER/RETREAT FAULT - MANUAL INSPECTION"}
+{"event": "TRIAL_ABORT", "t": 6768.89, "utc": "2026-11-22T09:43:39.005680+00:00", "stage": "A", "reason": "RuntimeError: A stage failed or B preposition fault"}
+{"event": "TRIAL_LOG_SAVED", "t": 6774.656, "utc": "2026-11-22T09:43:44.774435+00:00", "status": "FAILED_OR_ABORTED"}

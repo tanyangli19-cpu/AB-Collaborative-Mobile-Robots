@@ -1,0 +1,11 @@
+{"event": "EXHIBITION_START", "t": 22771.031, "utc": "2026-12-11T16:35:36.110160+00:00", "home_profile": "fast", "strategy": "SEQUENTIAL"}
+{"event": "A_MISSION_START", "t": 22777.296, "utc": "2026-12-11T16:35:42.377002+00:00"}
+{"event": "A_WORK_START", "t": 22778.171, "utc": "2026-12-11T16:35:43.247104+00:00", "a_start_xy": [1005.63, 556.81], "target_xy": [774.55, 302.49]}
+{"event": "A_PUSH_START", "t": 22797.437, "utc": "2026-12-11T16:36:02.525113+00:00"}
+{"event": "A_RETREAT_START", "t": 22805.953, "utc": "2026-12-11T16:36:11.027769+00:00"}
+{"event": "A_RETREAT_VISION_TIMEOUT_STOPPED", "t": 22818.437, "utc": "2026-12-11T16:36:23.514846+00:00", "pulses": 6, "reason": "ARUCO TIMEOUT - INSPECT"}
+{"event": "A_FAULT", "t": 22818.437, "utc": "2026-12-11T16:36:23.520018+00:00", "reason": "CONTROLLER/RETREAT FAULT - MANUAL INSPECTION"}
+{"event": "A_EXIT_INCOMPLETE", "t": 22818.812, "utc": "2026-12-11T16:36:23.889931+00:00", "reason": "CONTROLLER/RETREAT FAULT - MANUAL INSPECTION"}
+{"event": "A_RETREAT_RECOVERY_PENDING", "t": 22819.281, "utc": "2026-12-11T16:36:24.360208+00:00"}
+{"event": "EXHIBITION_ABORT", "t": 22854.671, "utc": "2026-12-11T16:36:59.747789+00:00", "stage": "HANDOFF", "reason": "Handoff verification timeout: Waiting for both ArUco markers"}
+{"event": "EXHIBITION_RESULT", "t": 22855.062, "utc": "2026-12-11T16:37:00.142825+00:00", "status": "FAILED", "delivery_controller_done": false, "retreat_recovered": true}

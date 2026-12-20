@@ -1,0 +1,13 @@
+# Multi-Robot Collaborative Transport Platform
+# Python dependencies / Python 第三方依赖
+# Checked against imports in multi_robot_project(4).zip (2026-11-23).
+# Versions are intentionally unpinned: the original environment did not include a verified lockfile.
+
+numpy
+requests
+opencv-contrib-python
+
+# Use opencv-contrib-python for cv2.aruco (ArucoDetector, DICT_4X4_50).
+# Do not install opencv-python alongside opencv-contrib-python in the same environment.
+# Standard-library modules (argparse, csv, json, pathlib, etc.) require no pip installation.
+# Arduino WiFiS3 and Servo are firmware-side libraries, not Python requirements.

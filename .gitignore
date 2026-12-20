@@ -1,0 +1,35 @@
+# Python caches and local virtual environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+robot_env/
+
+# Local editor and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Private configuration (keep example files)
+.env
+.env.*
+!.env.example
+secrets.h
+secrets.json
+
+# Temporary development and camera diagnostics
+/code/camera_window_backups/
+/code/data/a_vision_debug/
+/code/data/b_vision_debug/
+/code/data/ab_exhibition_trials/debug/
+/code/data/robot_b_geometry_before_magnet_*.json
+/code/data/robot_b_geometry.previous.json
+/code/data/robot_b_geometry_backup.json
+/code/data/zones_circle_before.json
+/code/data/ab_trials.zip
+
+# Do not ignore active calibration files, research logs,
+# CAD models, dissertation files or media assets.

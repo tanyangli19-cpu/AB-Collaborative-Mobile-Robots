@@ -1,0 +1,41 @@
+{"event": "TRIAL_START", "t": 7036.312, "utc": "2026-11-22T09:48:06.421773+00:00", "trial_id": "S2P_03", "strategy": "S2_P_FINISH", "preposition_live": true}
+{"event": "A_MISSION_START", "t": 7042.328, "utc": "2026-11-22T09:48:12.437941+00:00"}
+{"event": "A_WORK_START", "t": 7043.296, "utc": "2026-11-22T09:48:13.412379+00:00", "a_start_xy": [163.25, 579.74], "target_xy": [424.72, 305.45]}
+{"event": "A_PUSH_START", "t": 7055.078, "utc": "2026-11-22T09:48:25.189204+00:00"}
+{"event": "B_PREPOSITION_START", "t": 7055.328, "utc": "2026-11-22T09:48:25.445586+00:00", "live": true, "b_wait_point_px": [830.0, 369.0], "w": [643, 388, 55], "trigger": "A_PUSH_START"}
+{"event": "B_PREPOSITION_STEP", "t": 7055.609, "utc": "2026-11-22T09:48:25.725604+00:00", "action": "ADVANCE", "distance_px": 231.47, "heading_error_deg": -3.8, "step": 1}
+{"event": "A_W_PREPUSH", "t": 7055.687, "utc": "2026-11-22T09:48:25.795394+00:00", "step": 1, "block_xy": [424.9, 305.4], "distance_to_w_px": 233.3, "signed_past_w_px": -233.3, "inside_w": false, "previous_red_move_px": 0.0, "push_pulse_s": 0.1}
+{"event": "A_W_PREPUSH", "t": 7057.718, "utc": "2026-11-22T09:48:27.833265+00:00", "step": 2, "block_xy": [426.5, 306.1], "distance_to_w_px": 231.5, "signed_past_w_px": -231.5, "inside_w": false, "previous_red_move_px": 1.7, "push_pulse_s": 0.1}
+{"event": "B_PREPOSITION_STEP", "t": 7059.343, "utc": "2026-11-22T09:48:29.450363+00:00", "action": "ADVANCE", "distance_px": 183.35, "heading_error_deg": -2.2, "step": 5}
+{"event": "A_W_PREPUSH", "t": 7059.578, "utc": "2026-11-22T09:48:29.682964+00:00", "step": 3, "block_xy": [479.0, 335.0], "distance_to_w_px": 172.4, "signed_past_w_px": -172.1, "inside_w": false, "previous_red_move_px": 60.0, "push_pulse_s": 0.1}
+{"event": "A_W_PREPUSH", "t": 7061.421, "utc": "2026-11-22T09:48:31.532040+00:00", "step": 4, "block_xy": [532.9, 364.3], "distance_to_w_px": 112.6, "signed_past_w_px": -111.3, "inside_w": false, "previous_red_move_px": 61.4, "push_pulse_s": 0.035}
+{"event": "A_W_PREPUSH", "t": 7063.14, "utc": "2026-11-22T09:48:33.246321+00:00", "step": 5, "block_xy": [567.2, 381.3], "distance_to_w_px": 76.1, "signed_past_w_px": -73.3, "inside_w": false, "previous_red_move_px": 38.2, "push_pulse_s": 0.025}
+{"event": "B_PREPOSITION_STEP", "t": 7063.859, "utc": "2026-11-22T09:48:33.969901+00:00", "action": "ADVANCE", "distance_px": 128.62, "heading_error_deg": -5.8, "step": 10}
+{"event": "A_W_PREPUSH", "t": 7064.953, "utc": "2026-11-22T09:48:35.060782+00:00", "step": 6, "block_xy": [600.3, 396.0], "distance_to_w_px": 43.4, "signed_past_w_px": -37.1, "inside_w": false, "previous_red_move_px": 36.2, "push_pulse_s": 0.025}
+{"event": "A_RETREAT_START", "t": 7067.843, "utc": "2026-11-22T09:48:37.951105+00:00"}
+{"event": "B_PREPOSITION_STEP", "t": 7068.859, "utc": "2026-11-22T09:48:38.971219+00:00", "action": "TURN_LEFT", "distance_px": 84.36, "heading_error_deg": -12.0, "step": 15}
+{"event": "B_PREPOSITION_STEP", "t": 7074.703, "utc": "2026-11-22T09:48:44.821055+00:00", "action": "ADVANCE", "distance_px": 48.22, "heading_error_deg": -5.7, "step": 20}
+{"event": "A_DONE", "t": 7075.484, "utc": "2026-11-22T09:48:45.602199+00:00", "reverse_pulses": 6, "reverse_progress_px": 310.51, "a_stop_confirmed": true}
+{"event": "B_PREPOSITION_PAUSED", "t": 7075.984, "utc": "2026-11-22T09:48:46.100669+00:00", "reason": "A VERIFIED RETREAT FINISHED", "steps": 20, "elapsed_s": 20.656}
+{"event": "B_PREPOSITION_RESUMED", "t": 7077.046, "utc": "2026-11-22T09:48:47.158520+00:00", "steps": 20, "elapsed_s": 21.468}
+{"event": "B_PREPOSITION_DONE", "t": 7082.437, "utc": "2026-11-22T09:48:52.547399+00:00", "steps": 22, "duration_s": 27.109}
+{"event": "HANDOFF_READY", "t": 7087.25, "utc": "2026-11-22T09:48:57.367481+00:00", "a_xy": [221.75, 262.0], "b_xy": [902.0, 341.5], "block_xy": [634.96, 411.11], "w_center": [643, 388], "w_radius": 55, "block_center_error_px": 24.47, "a_distance_from_w_edge_px": 384.69}
+{"event": "B_CIRCULAR_HANDOFF_CONFIG", "t": 7088.046, "utc": "2026-11-22T09:48:58.165826+00:00", "w": [643, 388, 55]}
+{"event": "B_PROCESS_START", "t": 7088.046, "utc": "2026-11-22T09:48:58.165826+00:00"}
+{"event": "B_PHASE", "t": 7093.828, "utc": "2026-11-22T09:49:03.936001+00:00", "phase": "APPROACH"}
+{"event": "B_PHASE", "t": 7102.812, "utc": "2026-11-22T09:49:12.926573+00:00", "phase": "CONFIRM"}
+{"event": "B_PHASE", "t": 7105.906, "utc": "2026-11-22T09:49:16.011575+00:00", "phase": "APPROACH"}
+{"event": "B_PHASE", "t": 7106.812, "utc": "2026-11-22T09:49:16.929123+00:00", "phase": "CONFIRM"}
+{"event": "B_PHASE", "t": 7108.265, "utc": "2026-11-22T09:49:18.384477+00:00", "phase": "LOWERING"}
+{"event": "B_PHASE", "t": 7111.343, "utc": "2026-11-22T09:49:21.449441+00:00", "phase": "MAGNETIZING"}
+{"event": "B_PHASE", "t": 7113.578, "utc": "2026-11-22T09:49:23.695827+00:00", "phase": "RAISING"}
+{"event": "B_PHASE", "t": 7117.89, "utc": "2026-11-22T09:49:28.003161+00:00", "phase": "TURN_RIGHT"}
+{"event": "B_PHASE", "t": 7127.734, "utc": "2026-11-22T09:49:37.840292+00:00", "phase": "TRANSPORT"}
+{"event": "B_PHASE", "t": 7140.203, "utc": "2026-11-22T09:49:50.311952+00:00", "phase": "DROP_CONFIRM"}
+{"event": "B_PHASE", "t": 7141.75, "utc": "2026-11-22T09:49:51.859581+00:00", "phase": "DROP_LOWER"}
+{"event": "B_PHASE", "t": 7146.156, "utc": "2026-11-22T09:49:56.266520+00:00", "phase": "DROP_SETTLE"}
+{"event": "B_PHASE", "t": 7146.968, "utc": "2026-11-22T09:49:57.079869+00:00", "phase": "DROP_RELEASE"}
+{"event": "B_PHASE", "t": 7148.0, "utc": "2026-11-22T09:49:58.107649+00:00", "phase": "DROP_HOME"}
+{"event": "B_PHASE", "t": 7150.765, "utc": "2026-11-22T09:50:00.877692+00:00", "phase": "DONE"}
+{"event": "TRIAL_CONTROLLER_DONE", "t": 7151.421, "utc": "2026-11-22T09:50:01.541000+00:00"}
+{"event": "TRIAL_LOG_SAVED", "t": 7185.093, "utc": "2026-11-22T09:50:35.202988+00:00", "status": "CONTROLLER_DONE"}

@@ -1,0 +1,18 @@
+{
+  "b_wait_point_px": [
+    830,
+    369
+  ],
+  "w_path_margin_px": 125,
+  "ab_path_clearance_px": 220,
+  "arrival_px": 30,
+  "cooldown_s": 0.45,
+  "max_steps": 85,
+  "max_seconds": 65,
+  "turn_pwm": 85,
+  "drive_pwm": 90,
+  "turn_pulse_s": 0.025,
+  "drive_pulse_s": 0.04,
+  "heading_tolerance_deg": 12,
+  "a_route_clearance_px": 145
+}

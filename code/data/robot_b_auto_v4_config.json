@@ -1,0 +1,11 @@
+{
+  "drop_point": [
+    487,
+    189
+  ],
+  "auto_arm_on_start": false,
+  "candidate_stable_seconds": 2.0,
+  "candidate_min_frames": 12,
+  "candidate_max_spread_px": 8.0,
+  "a_robot_clearance_px": 160.0
+}

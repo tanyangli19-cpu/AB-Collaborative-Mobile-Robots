@@ -1,0 +1,3 @@
+{"event": "EXHIBITION_START", "t": 12258.093, "utc": "2026-12-12T14:59:18.236525+00:00", "home_profile": "fast", "strategy": "SEQUENTIAL"}
+{"event": "EXHIBITION_ABORT", "t": 12258.656, "utc": "2026-12-12T14:59:18.798001+00:00", "stage": "PRECHECK", "reason": "Magnet ON: remove/support load before explicit empty confirmation"}
+{"event": "EXHIBITION_RESULT", "t": 12259.015, "utc": "2026-12-12T14:59:19.159664+00:00", "status": "FAILED", "delivery_controller_done": false, "retreat_recovered": false}

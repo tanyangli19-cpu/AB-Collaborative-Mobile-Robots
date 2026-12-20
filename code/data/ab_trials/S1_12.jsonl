@@ -1,0 +1,13 @@
+{"event": "TRIAL_START", "t": 669.453, "utc": "2026-11-22T08:01:59.563181+00:00", "trial_id": "S1_12", "strategy": "S1"}
+{"event": "A_MISSION_START", "t": 676.812, "utc": "2026-11-22T08:02:06.922265+00:00"}
+{"event": "A_WORK_START", "t": 686.406, "utc": "2026-11-22T08:02:16.519708+00:00", "a_start_xy": [162.22, 572.58], "target_xy": [426.67, 305.83]}
+{"event": "A_PUSH_START", "t": 696.859, "utc": "2026-11-22T08:02:26.968604+00:00"}
+{"event": "A_RETREAT_START", "t": 703.953, "utc": "2026-11-22T08:02:34.064228+00:00"}
+{"event": "A_DONE", "t": 712.156, "utc": "2026-11-22T08:02:42.269204+00:00", "reverse_pulses": 6, "reverse_progress_px": 333.28, "a_stop_confirmed": true}
+{"event": "HANDOFF_READY", "t": 718.39, "utc": "2026-11-22T08:02:48.503985+00:00", "a_xy": [176.25, 241.25], "b_xy": [1114.75, 296.5], "block_xy": [616.43, 393.02], "w_center": [643, 388], "w_radius": 55, "block_center_error_px": 27.04, "a_distance_from_w_edge_px": 434.28}
+{"event": "B_PROCESS_START", "t": 718.89, "utc": "2026-11-22T08:02:49.006261+00:00"}
+{"event": "B_PHASE", "t": 724.984, "utc": "2026-11-22T08:02:55.103701+00:00", "phase": "APPROACH"}
+{"event": "B_FAULT", "t": 737.968, "utc": "2026-11-22T08:03:08.078502+00:00", "reason": "B ARUCO LOST", "hard_fault": false}
+{"event": "B_EXIT_INCOMPLETE", "t": 738.234, "utc": "2026-11-22T08:03:08.342451+00:00", "reason": "B ARUCO LOST"}
+{"event": "TRIAL_ABORT", "t": 738.531, "utc": "2026-11-22T08:03:08.646702+00:00", "stage": "B", "reason": "RuntimeError: B DID NOT COMPLETE ITS ORIGINAL AUTO SEQUENCE"}
+{"event": "TRIAL_LOG_SAVED", "t": 753.984, "utc": "2026-11-22T08:03:24.103226+00:00", "status": "FAILED_OR_ABORTED"}

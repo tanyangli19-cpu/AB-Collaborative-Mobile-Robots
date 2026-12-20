@@ -1,0 +1,13 @@
+{"event": "EXHIBITION_START", "t": 9939.593, "utc": "2026-12-12T14:20:39.737889+00:00", "home_profile": "fast", "strategy": "SEQUENTIAL"}
+{"event": "A_MISSION_START", "t": 9945.921, "utc": "2026-12-12T14:20:46.053314+00:00"}
+{"event": "A_WORK_START", "t": 9946.921, "utc": "2026-12-12T14:20:47.064249+00:00", "a_start_xy": [986.38, 554.76], "target_xy": [772.87, 298.87]}
+{"event": "A_PUSH_START", "t": 9966.156, "utc": "2026-12-12T14:21:06.288961+00:00"}
+{"event": "A_RETREAT_START", "t": 9974.593, "utc": "2026-12-12T14:21:14.728826+00:00"}
+{"event": "A_DONE", "t": 9982.171, "utc": "2026-12-12T14:21:22.312986+00:00", "reverse_pulses": 6, "reverse_progress_px": 148.9, "a_stop_confirmed": true}
+{"event": "HANDOFF_READY", "t": 9989.062, "utc": "2026-12-12T14:21:29.202818+00:00", "a_xy": [911.7578887939453, 116.17337989807129], "b_xy": [170.06907272338867, 478.7127914428711], "block_xy": [685.5933988764045, 374.83075842696627], "w_center": [648, 391], "w_radius": 84, "block_center_error_px": 40.923196504275865, "a_distance_from_w_edge_px": 296.9171760602153}
+{"event": "B_PROCESS_START", "t": 9989.453, "utc": "2026-12-12T14:21:29.586552+00:00"}
+{"event": "B_PHASE", "t": 9996.64, "utc": "2026-12-12T14:21:36.780272+00:00", "phase": "APPROACH"}
+{"event": "B_FAULT", "t": 10049.0, "utc": "2026-12-12T14:22:29.145605+00:00", "reason": "PICKUP NAVIGATION PULSE LIMIT REACHED", "hard_fault": false}
+{"event": "B_EXIT_INCOMPLETE", "t": 10049.312, "utc": "2026-12-12T14:22:29.446366+00:00", "reason": "PICKUP NAVIGATION PULSE LIMIT REACHED"}
+{"event": "EXHIBITION_ABORT", "t": 10050.109, "utc": "2026-12-12T14:22:30.244659+00:00", "stage": "B", "reason": "B delivery incomplete"}
+{"event": "EXHIBITION_RESULT", "t": 10050.5, "utc": "2026-12-12T14:22:30.633137+00:00", "status": "FAILED", "delivery_controller_done": false, "retreat_recovered": false}

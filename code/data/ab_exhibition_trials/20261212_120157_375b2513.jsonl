@@ -1,0 +1,5 @@
+{"event": "EXHIBITION_START", "t": 1618.015, "utc": "2026-12-12T12:01:58.157619+00:00", "home_profile": "careful", "strategy": "SEQUENTIAL"}
+{"event": "A_MISSION_START", "t": 1624.203, "utc": "2026-12-12T12:02:04.346610+00:00"}
+{"event": "A_EXIT_INCOMPLETE", "t": 1639.921, "utc": "2026-12-12T12:02:20.063272+00:00", "reason": "A window closed / user quit"}
+{"event": "EXHIBITION_ABORT", "t": 1640.468, "utc": "2026-12-12T12:02:20.611106+00:00", "stage": "A", "reason": "A incomplete; not an eligible retreat recovery"}
+{"event": "EXHIBITION_RESULT", "t": 1640.859, "utc": "2026-12-12T12:02:20.993562+00:00", "status": "FAILED", "delivery_controller_done": false, "retreat_recovered": false}

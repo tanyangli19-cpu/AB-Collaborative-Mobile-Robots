@@ -1,0 +1,8 @@
+{"event": "EXHIBITION_START", "t": 14500.359, "utc": "2026-12-10T15:04:30.496716+00:00", "home_profile": "fast"}
+{"event": "A_MISSION_START", "t": 14506.843, "utc": "2026-12-10T15:04:36.976768+00:00"}
+{"event": "A_WORK_START", "t": 14507.781, "utc": "2026-12-10T15:04:37.916007+00:00", "a_start_xy": [1037.85, 517.24], "target_xy": [771.92, 235.99]}
+{"event": "A_WORK_START", "t": 14519.062, "utc": "2026-12-10T15:04:49.191612+00:00", "a_start_xy": [894.45, 234.39], "target_xy": [731.85, 256.9]}
+{"event": "A_FAULT", "t": 14522.078, "utc": "2026-12-10T15:04:52.206673+00:00", "reason": "CONTROLLER/RETREAT FAULT - MANUAL INSPECTION"}
+{"event": "A_EXIT_INCOMPLETE", "t": 14522.437, "utc": "2026-12-10T15:04:52.573482+00:00", "reason": "CONTROLLER/RETREAT FAULT - MANUAL INSPECTION"}
+{"event": "EXHIBITION_ABORT", "t": 14522.859, "utc": "2026-12-10T15:04:52.992205+00:00", "stage": "A", "reason": "A incomplete; not an eligible retreat recovery"}
+{"event": "EXHIBITION_RESULT", "t": 14523.203, "utc": "2026-12-10T15:04:53.344942+00:00", "status": "FAILED", "delivery_controller_done": false, "retreat_recovered": false}

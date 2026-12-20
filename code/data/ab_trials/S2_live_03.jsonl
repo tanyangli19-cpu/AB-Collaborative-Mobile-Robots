@@ -1,0 +1,12 @@
+{"event": "TRIAL_START", "t": 4783.781, "utc": "2026-11-22T09:10:33.900598+00:00", "trial_id": "S2_live_03", "strategy": "S2", "preposition_live": true}
+{"event": "A_MISSION_START", "t": 4789.187, "utc": "2026-11-22T09:10:39.296287+00:00"}
+{"event": "A_WORK_START", "t": 4790.156, "utc": "2026-11-22T09:10:40.276397+00:00", "a_start_xy": [167.72, 573.68], "target_xy": [424.68, 306.69]}
+{"event": "A_PUSH_START", "t": 4808.078, "utc": "2026-11-22T09:10:58.186833+00:00"}
+{"event": "B_PREPOSITION_START", "t": 4808.531, "utc": "2026-11-22T09:10:58.649073+00:00", "live": true, "b_wait_point_px": [830.0, 369.0], "w": [643, 388, 55], "trigger": "A_PUSH_START"}
+{"event": "B_PREPOSITION_STEP", "t": 4808.828, "utc": "2026-11-22T09:10:58.937100+00:00", "action": "ADVANCE", "distance_px": 235.4, "heading_error_deg": -3.9, "step": 1}
+{"event": "B_PREPOSITION_STEP", "t": 4812.687, "utc": "2026-11-22T09:11:02.796513+00:00", "action": "ADVANCE", "distance_px": 192.69, "heading_error_deg": -7.4, "step": 5}
+{"event": "B_PREPOSITION_PARTIAL", "t": 4814.562, "utc": "2026-11-22T09:11:04.670545+00:00", "reason": "A MISSION HOLD", "steps": 6, "duration_s": 6.031}
+{"event": "A_FAULT", "t": 4814.562, "utc": "2026-11-22T09:11:04.671356+00:00", "reason": "CONTROLLER/RETREAT FAULT - MANUAL INSPECTION"}
+{"event": "A_EXIT_INCOMPLETE", "t": 4815.031, "utc": "2026-11-22T09:11:05.146661+00:00", "reason": "CONTROLLER/RETREAT FAULT - MANUAL INSPECTION"}
+{"event": "TRIAL_ABORT", "t": 4815.187, "utc": "2026-11-22T09:11:05.305623+00:00", "stage": "A", "reason": "RuntimeError: A stage failed or B preposition fault"}
+{"event": "TRIAL_LOG_SAVED", "t": 4836.125, "utc": "2026-11-22T09:11:26.234736+00:00", "status": "FAILED_OR_ABORTED"}

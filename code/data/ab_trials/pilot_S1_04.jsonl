@@ -1,0 +1,4 @@
+{"event": "TRIAL_START", "t": 17892.531, "utc": "2026-11-21T21:16:49.467727+00:00", "trial_id": "pilot_S1_04", "strategy": "S1"}
+{"event": "A_FAULT", "t": 17911.921, "utc": "2026-11-21T21:17:08.857863+00:00", "reason": "RuntimeError: INITIAL STOP FAILED - CUT POWER"}
+{"event": "TRIAL_ABORT", "t": 17912.125, "utc": "2026-11-21T21:17:09.059472+00:00", "stage": "A", "reason": "RuntimeError: A FAILED OR DID NOT COMPLETE VERIFIED RETREAT"}
+{"event": "TRIAL_LOG_SAVED", "t": 17930.953, "utc": "2026-11-21T21:17:27.893131+00:00", "status": "FAILED_OR_ABORTED"}

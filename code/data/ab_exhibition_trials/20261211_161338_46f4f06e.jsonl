@@ -1,0 +1,7 @@
+{"event": "EXHIBITION_START", "t": 21453.453, "utc": "2026-12-11T16:13:38.527133+00:00", "home_profile": "fast", "strategy": "SEQUENTIAL"}
+{"event": "A_MISSION_START", "t": 21459.531, "utc": "2026-12-11T16:13:44.612963+00:00"}
+{"event": "A_WORK_START", "t": 21460.562, "utc": "2026-12-11T16:13:45.645436+00:00", "a_start_xy": [1030.72, 491.6], "target_xy": [777.82, 294.14]}
+{"event": "A_FAULT", "t": 21470.421, "utc": "2026-12-11T16:13:55.496309+00:00", "reason": "CONTROLLER/RETREAT FAULT - MANUAL INSPECTION"}
+{"event": "A_EXIT_INCOMPLETE", "t": 21470.781, "utc": "2026-12-11T16:13:55.860007+00:00", "reason": "CONTROLLER/RETREAT FAULT - MANUAL INSPECTION"}
+{"event": "EXHIBITION_ABORT", "t": 21471.343, "utc": "2026-12-11T16:13:56.420613+00:00", "stage": "A", "reason": "A incomplete; not an eligible retreat recovery"}
+{"event": "EXHIBITION_RESULT", "t": 21471.703, "utc": "2026-12-11T16:13:56.786622+00:00", "status": "FAILED", "delivery_controller_done": false, "retreat_recovered": false}

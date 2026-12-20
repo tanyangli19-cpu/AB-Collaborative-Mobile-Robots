@@ -1,0 +1,8 @@
+{"event": "EXHIBITION_START", "t": 1683.015, "utc": "2026-12-12T12:03:03.159233+00:00", "home_profile": "careful", "strategy": "SEQUENTIAL"}
+{"event": "A_MISSION_START", "t": 1689.671, "utc": "2026-12-12T12:03:09.815929+00:00"}
+{"event": "A_WORK_START", "t": 1704.343, "utc": "2026-12-12T12:03:24.488387+00:00", "a_start_xy": [1005.95, 540.7], "target_xy": [770.49, 295.84]}
+{"event": "A_FAULT", "t": 1706.25, "utc": "2026-12-12T12:03:26.392666+00:00", "reason": "CONTROLLER/RETREAT FAULT - MANUAL INSPECTION"}
+{"event": "A_EXIT_INCOMPLETE", "t": 1707.593, "utc": "2026-12-12T12:03:27.731632+00:00", "reason": "CONTROLLER/RETREAT FAULT - MANUAL INSPECTION"}
+{"event": "EXHIBITION_ABORT", "t": 1707.953, "utc": "2026-12-12T12:03:28.084826+00:00", "stage": "A", "reason": "A incomplete; not an eligible retreat recovery"}
+{"event": "STOP_UNCONFIRMED", "t": 1709.031, "utc": "2026-12-12T12:03:29.175487+00:00", "reason": "STOP UNCONFIRMED: A; CUT MOTOR POWER"}
+{"event": "EXHIBITION_RESULT", "t": 1709.031, "utc": "2026-12-12T12:03:29.176514+00:00", "status": "FAILED", "delivery_controller_done": false, "retreat_recovered": false}

@@ -1,0 +1,18 @@
+{"event": "TRIAL_START", "t": 20952.171, "utc": "2026-11-21T22:07:50.209760+00:00", "trial_id": "pilot_S1_10", "strategy": "S1"}
+{"event": "A_MISSION_START", "t": 20958.296, "utc": "2026-11-21T22:07:56.334038+00:00"}
+{"event": "A_WORK_START", "t": 20960.078, "utc": "2026-11-21T22:07:58.114265+00:00", "a_start_xy": [163.83, 577.32], "target_xy": [424.47, 303.87]}
+{"event": "A_PUSH_START", "t": 20971.25, "utc": "2026-11-21T22:08:09.282529+00:00"}
+{"event": "A_RETREAT_START", "t": 20981.015, "utc": "2026-11-21T22:08:19.051224+00:00"}
+{"event": "A_DONE", "t": 20989.375, "utc": "2026-11-21T22:08:27.420787+00:00", "reverse_pulses": 6, "reverse_progress_px": 278.53, "a_stop_confirmed": true}
+{"event": "HANDOFF_READY", "t": 20998.343, "utc": "2026-11-21T22:08:36.375969+00:00", "a_xy": [247.0, 231.25], "b_xy": [1129.75, 301.25], "block_xy": [625.82, 387.8], "w_center": [643, 388], "w_radius": 55, "block_center_error_px": 17.18, "a_distance_from_w_edge_px": 370.9}
+{"event": "B_PROCESS_START", "t": 20999.031, "utc": "2026-11-21T22:08:37.064520+00:00"}
+{"event": "B_PHASE", "t": 21006.187, "utc": "2026-11-21T22:08:44.220597+00:00", "phase": "APPROACH"}
+{"event": "B_PHASE", "t": 21028.281, "utc": "2026-11-21T22:09:06.326923+00:00", "phase": "CONFIRM"}
+{"event": "B_PHASE", "t": 21030.765, "utc": "2026-11-21T22:09:08.798420+00:00", "phase": "LOWERING"}
+{"event": "B_PHASE", "t": 21033.625, "utc": "2026-11-21T22:09:11.666419+00:00", "phase": "MAGNETIZING"}
+{"event": "B_PHASE", "t": 21036.375, "utc": "2026-11-21T22:09:14.416138+00:00", "phase": "RAISING"}
+{"event": "B_PHASE", "t": 21040.89, "utc": "2026-11-21T22:09:18.932200+00:00", "phase": "TURN_RIGHT"}
+{"event": "B_FAULT", "t": 21057.593, "utc": "2026-11-21T22:09:35.626682+00:00", "reason": "QUIT", "hard_fault": false}
+{"event": "B_EXIT_INCOMPLETE", "t": 21058.031, "utc": "2026-11-21T22:09:36.075413+00:00", "reason": "QUIT"}
+{"event": "TRIAL_ABORT", "t": 21058.359, "utc": "2026-11-21T22:09:36.395915+00:00", "stage": "B", "reason": "RuntimeError: B DID NOT COMPLETE ITS ORIGINAL AUTO SEQUENCE"}
+{"event": "TRIAL_LOG_SAVED", "t": 21064.625, "utc": "2026-11-21T22:09:42.659430+00:00", "status": "FAILED_OR_ABORTED"}

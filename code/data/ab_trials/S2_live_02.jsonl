@@ -1,0 +1,20 @@
+{"event": "TRIAL_START", "t": 4637.718, "utc": "2026-11-22T09:08:07.838189+00:00", "trial_id": "S2_live_02", "strategy": "S2", "preposition_live": true}
+{"event": "A_MISSION_START", "t": 4644.281, "utc": "2026-11-22T09:08:14.392787+00:00"}
+{"event": "A_WORK_START", "t": 4645.25, "utc": "2026-11-22T09:08:15.361704+00:00", "a_start_xy": [165.73, 569.17], "target_xy": [424.32, 306.68]}
+{"event": "A_PUSH_START", "t": 4655.312, "utc": "2026-11-22T09:08:25.429011+00:00"}
+{"event": "B_PREPOSITION_START", "t": 4655.562, "utc": "2026-11-22T09:08:25.669649+00:00", "live": true, "b_wait_point_px": [830.0, 369.0], "w": [643, 388, 55], "trigger": "A_PUSH_START"}
+{"event": "B_PREPOSITION_STEP", "t": 4655.843, "utc": "2026-11-22T09:08:25.963289+00:00", "action": "ADVANCE", "distance_px": 232.99, "heading_error_deg": -7.0, "step": 1}
+{"event": "B_PREPOSITION_STEP", "t": 4659.359, "utc": "2026-11-22T09:08:29.471864+00:00", "action": "ADVANCE", "distance_px": 192.12, "heading_error_deg": -8.4, "step": 5}
+{"event": "B_PREPOSITION_STEP", "t": 4664.093, "utc": "2026-11-22T09:08:34.204624+00:00", "action": "TURN_LEFT", "distance_px": 148.87, "heading_error_deg": -14.4, "step": 10}
+{"event": "A_RETREAT_START", "t": 4666.156, "utc": "2026-11-22T09:08:36.272459+00:00"}
+{"event": "B_PREPOSITION_STEP", "t": 4669.281, "utc": "2026-11-22T09:08:39.392439+00:00", "action": "TURN_LEFT", "distance_px": 106.23, "heading_error_deg": -13.4, "step": 15}
+{"event": "A_DONE", "t": 4673.765, "utc": "2026-11-22T09:08:43.876647+00:00", "reverse_pulses": 6, "reverse_progress_px": 275.17, "a_stop_confirmed": true}
+{"event": "B_PREPOSITION_PARTIAL", "t": 4674.265, "utc": "2026-11-22T09:08:44.378944+00:00", "reason": "A STAGE FINISHED", "steps": 18, "duration_s": 18.703}
+{"event": "HANDOFF_READY", "t": 4678.921, "utc": "2026-11-22T09:08:49.041611+00:00", "a_xy": [241.5, 251.5], "b_xy": [958.0, 315.5], "block_xy": [619.51, 403.02], "w_center": [643, 388], "w_radius": 55, "block_center_error_px": 27.88, "a_distance_from_w_edge_px": 369.07}
+{"event": "B_CIRCULAR_HANDOFF_CONFIG", "t": 4679.687, "utc": "2026-11-22T09:08:49.795983+00:00", "w": [643, 388, 55]}
+{"event": "B_PROCESS_START", "t": 4679.687, "utc": "2026-11-22T09:08:49.795983+00:00"}
+{"event": "B_PHASE", "t": 4685.546, "utc": "2026-11-22T09:08:55.658854+00:00", "phase": "APPROACH"}
+{"event": "B_FAULT", "t": 4688.781, "utc": "2026-11-22T09:08:58.887664+00:00", "reason": "COMMAND/NETWORK ERROR: STOP returned False - CUT MOTOR POWER", "hard_fault": true}
+{"event": "B_EXIT_INCOMPLETE", "t": 4689.89, "utc": "2026-11-22T09:09:00.005397+00:00", "reason": "COMMAND/NETWORK ERROR: STOP returned False - CUT MOTOR POWER"}
+{"event": "TRIAL_ABORT", "t": 4690.109, "utc": "2026-11-22T09:09:00.215323+00:00", "stage": "B", "reason": "RuntimeError: B original V4.4 failed / did not complete"}
+{"event": "TRIAL_LOG_SAVED", "t": 4712.796, "utc": "2026-11-22T09:09:22.913893+00:00", "status": "FAILED_OR_ABORTED"}

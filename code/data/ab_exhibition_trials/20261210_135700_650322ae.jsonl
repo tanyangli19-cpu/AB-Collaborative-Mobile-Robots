@@ -1,0 +1,18 @@
+{"event": "EXHIBITION_START", "t": 10451.046, "utc": "2026-12-10T13:57:01.178565+00:00", "home_profile": "careful"}
+{"event": "A_MISSION_START", "t": 10455.828, "utc": "2026-12-10T13:57:05.961896+00:00"}
+{"event": "A_WORK_START", "t": 10456.828, "utc": "2026-12-10T13:57:06.968055+00:00", "a_start_xy": [1014.04, 501.41], "target_xy": [740.01, 306.54]}
+{"event": "A_PUSH_START", "t": 10468.812, "utc": "2026-12-10T13:57:18.946187+00:00"}
+{"event": "A_RETREAT_START", "t": 10475.921, "utc": "2026-12-10T13:57:26.056867+00:00"}
+{"event": "A_DONE", "t": 10483.5, "utc": "2026-12-10T13:57:33.638466+00:00", "reverse_pulses": 6, "reverse_progress_px": 172.68, "a_stop_confirmed": true}
+{"event": "HANDOFF_READY", "t": 10488.781, "utc": "2026-12-10T13:57:38.914804+00:00", "a_xy": [878.5695343017578, 85.56547546386719], "b_xy": [124.79019737243652, 506.7334289550781], "block_xy": [666.6200808338651, 384.1472027228249], "w_center": [648, 391], "w_radius": 84, "block_center_error_px": 19.841074587373797, "a_distance_from_w_edge_px": 298.69120570865357}
+{"event": "B_PROCESS_START", "t": 10489.203, "utc": "2026-12-10T13:57:39.338624+00:00"}
+{"event": "B_PHASE", "t": 10494.484, "utc": "2026-12-10T13:57:44.623552+00:00", "phase": "APPROACH"}
+{"event": "B_PHASE", "t": 10525.921, "utc": "2026-12-10T13:58:16.062056+00:00", "phase": "CONFIRM"}
+{"event": "B_PHASE", "t": 10527.109, "utc": "2026-12-10T13:58:17.248772+00:00", "phase": "APPROACH"}
+{"event": "B_PHASE", "t": 10527.375, "utc": "2026-12-10T13:58:17.507981+00:00", "phase": "CONFIRM"}
+{"event": "B_PHASE", "t": 10529.031, "utc": "2026-12-10T13:58:19.161114+00:00", "phase": "APPROACH"}
+{"event": "B_PHASE", "t": 10529.5, "utc": "2026-12-10T13:58:19.636154+00:00", "phase": "CONFIRM"}
+{"event": "B_FAULT", "t": 10530.859, "utc": "2026-12-10T13:58:20.991365+00:00", "reason": "REPEATED CONFIRMATION FAILURE WITHOUT MOVEMENT", "hard_fault": false}
+{"event": "B_EXIT_INCOMPLETE", "t": 10531.187, "utc": "2026-12-10T13:58:21.318990+00:00", "reason": "REPEATED CONFIRMATION FAILURE WITHOUT MOVEMENT"}
+{"event": "EXHIBITION_ABORT", "t": 10531.718, "utc": "2026-12-10T13:58:21.851820+00:00", "stage": "B", "reason": "B delivery incomplete"}
+{"event": "EXHIBITION_RESULT", "t": 10532.171, "utc": "2026-12-10T13:58:22.299771+00:00", "status": "FAILED", "delivery_controller_done": false, "retreat_recovered": false}

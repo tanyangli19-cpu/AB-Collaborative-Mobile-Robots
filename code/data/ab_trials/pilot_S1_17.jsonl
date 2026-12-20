@@ -1,0 +1,9 @@
+{"event": "TRIAL_START", "t": 3515.89, "utc": "2026-11-24T15:46:03.993274+00:00", "trial_id": "pilot_S1_17", "strategy": "S1"}
+{"event": "A_MISSION_START", "t": 3521.968, "utc": "2026-11-24T15:46:10.075489+00:00"}
+{"event": "A_WORK_START", "t": 3530.046, "utc": "2026-11-24T15:46:18.156349+00:00", "a_start_xy": [243.98, 91.18], "target_xy": [506.78, 340.54]}
+{"event": "A_PUSH_START", "t": 3536.218, "utc": "2026-11-24T15:46:24.313589+00:00"}
+{"event": "A_RETREAT_START", "t": 3540.125, "utc": "2026-11-24T15:46:28.221540+00:00"}
+{"event": "A_FAULT", "t": 3548.781, "utc": "2026-11-24T15:46:36.886913+00:00", "reason": "CONTROLLER/RETREAT FAULT - MANUAL INSPECTION"}
+{"event": "A_EXIT_INCOMPLETE", "t": 3549.14, "utc": "2026-11-24T15:46:37.239019+00:00", "reason": "CONTROLLER/RETREAT FAULT - MANUAL INSPECTION"}
+{"event": "TRIAL_ABORT", "t": 3549.328, "utc": "2026-11-24T15:46:37.428402+00:00", "stage": "A", "reason": "RuntimeError: A FAILED OR DID NOT COMPLETE VERIFIED RETREAT"}
+{"event": "TRIAL_LOG_SAVED", "t": 3565.359, "utc": "2026-11-24T15:46:53.458989+00:00", "status": "FAILED_OR_ABORTED"}

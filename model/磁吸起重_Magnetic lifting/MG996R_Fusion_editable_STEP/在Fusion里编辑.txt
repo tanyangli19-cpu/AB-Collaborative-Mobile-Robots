@@ -1,0 +1,37 @@
+Fusion 实体编辑版
+
+这套文件直接来自机械臂的实体建模源文件，保留平面和圆柱面。
+STL 保存三角网格；STEP 保存实体几何。模型封闭本身不会阻碍编辑。
+
+文件：
+01_chassis_base.step          底盘安装底座
+02_under_chassis_plate.step   底部压板
+03_servo_bracket.step         开放式舵机支架
+04_lifting_arm.step           抬升摆臂
+05_magnet_wrist.step          电磁铁安装头
+06_wrist_bushing.step         转轴隔套
+00_assembly_reference.step    已装配位置参考，包含舵机等参考物体
+
+建议先单独打开需要修改的零件，而不是整个装配。
+在 Fusion 使用“文件 > 打开”选择 STEP；也可从数据面板上传后打开。
+使用“实体”工具编辑，通常无需进行“转换网格”。
+
+常见修改：
+- 改孔大小：选孔内的圆柱面，用“按拉 / Press Pull”（Q）或“偏移面 / Offset Face”。
+- 改板厚：选板的平面，使用按拉或偏移面。
+- 改舵机开口：选开口内侧的平面，按需要向外偏移。
+- 增加孔或缺口：在实体平面上新建草图，再做拉伸切除。
+偏移距离与孔直径变化不是一回事；修改后用测量工具核对最终尺寸。
+
+STEP 不含原始草图尺寸和原始建模时间线，不能像原生参数化模型一样修改旧草图。
+它可以进行实体直接编辑，也可以在其上增加新的草图和特征。
+保存成 Fusion 设计后，后续修改可以保存在自己的文件中；原始建模历史不会因此恢复。
+
+注意：这里没有改变零件尺寸或结构。需要保持底盘四孔及关联配合一致。
+单位为 mm；主体装配方法沿用上一套文件中的“先读我_装配与修改.md”。
+
+Autodesk 官方参考：
+STEP 导入及设计历史说明：
+https://www.autodesk.com/products/fusion-360/blog/import-step-file-into-fusion-360/
+实体修改工具：
+https://help.autodesk.com/view/fusion360/ENU/?contextId=GD-MODIFY-TOOLS

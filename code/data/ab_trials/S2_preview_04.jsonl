@@ -1,0 +1,22 @@
+{"event": "TRIAL_START", "t": 3184.906, "utc": "2026-11-22T08:43:55.018162+00:00", "trial_id": "S2_preview_04", "strategy": "S2_PREVIEW", "preposition_live": false}
+{"event": "A_MISSION_START", "t": 3190.703, "utc": "2026-11-22T08:44:00.821600+00:00"}
+{"event": "A_WORK_START", "t": 3191.656, "utc": "2026-11-22T08:44:01.767888+00:00", "a_start_xy": [167.35, 585.71], "target_xy": [426.21, 306.04]}
+{"event": "A_PUSH_START", "t": 3204.671, "utc": "2026-11-22T08:44:14.776621+00:00"}
+{"event": "B_PREPOSITION_START", "t": 3204.671, "utc": "2026-11-22T08:44:14.776621+00:00", "live": false, "b_wait_point_px": [830.0, 369.0], "w": [643, 388, 55], "trigger": "A_PUSH_START"}
+{"event": "B_PREPOSITION_PREVIEW", "t": 3204.671, "utc": "2026-11-22T08:44:14.777621+00:00", "b_xy": [1064.4, 305.1], "a_xy": [231.0, 228.0], "wait_point": [830.0, 369.0]}
+{"event": "A_RETREAT_START", "t": 3213.281, "utc": "2026-11-22T08:44:23.397819+00:00"}
+{"event": "A_DONE", "t": 3220.546, "utc": "2026-11-22T08:44:30.657953+00:00", "reverse_pulses": 6, "reverse_progress_px": 282.25, "a_stop_confirmed": true}
+{"event": "B_PREPOSITION_PREVIEW_DONE", "t": 3220.906, "utc": "2026-11-22T08:44:31.012732+00:00", "reason": "A STAGE FINISHED"}
+{"event": "HANDOFF_READY", "t": 3225.484, "utc": "2026-11-22T08:44:35.601022+00:00", "a_xy": [238.0, 265.5], "b_xy": [1122.75, 299.75], "block_xy": [630.34, 396.06], "w_center": [643, 388], "w_radius": 55, "block_center_error_px": 15.01, "a_distance_from_w_edge_px": 368.12}
+{"event": "B_CIRCULAR_HANDOFF_CONFIG", "t": 3226.093, "utc": "2026-11-22T08:44:36.207465+00:00", "w": [643, 388, 55]}
+{"event": "B_PROCESS_START", "t": 3226.093, "utc": "2026-11-22T08:44:36.207465+00:00"}
+{"event": "B_PHASE", "t": 3232.093, "utc": "2026-11-22T08:44:42.212063+00:00", "phase": "APPROACH"}
+{"event": "B_PHASE", "t": 3258.359, "utc": "2026-11-22T08:45:08.475066+00:00", "phase": "CONFIRM"}
+{"event": "B_PHASE", "t": 3259.906, "utc": "2026-11-22T08:45:10.014890+00:00", "phase": "LOWERING"}
+{"event": "B_PHASE", "t": 3262.812, "utc": "2026-11-22T08:45:12.921391+00:00", "phase": "MAGNETIZING"}
+{"event": "B_PHASE", "t": 3265.156, "utc": "2026-11-22T08:45:15.266357+00:00", "phase": "RAISING"}
+{"event": "B_PHASE", "t": 3269.515, "utc": "2026-11-22T08:45:19.631133+00:00", "phase": "TURN_RIGHT"}
+{"event": "B_FAULT", "t": 3271.484, "utc": "2026-11-22T08:45:21.591411+00:00", "reason": "QUIT", "hard_fault": false}
+{"event": "B_EXIT_INCOMPLETE", "t": 3271.718, "utc": "2026-11-22T08:45:21.826793+00:00", "reason": "QUIT"}
+{"event": "TRIAL_ABORT", "t": 3271.906, "utc": "2026-11-22T08:45:22.015298+00:00", "stage": "B", "reason": "RuntimeError: B original V4.4 failed / did not complete"}
+{"event": "TRIAL_LOG_SAVED", "t": 3274.609, "utc": "2026-11-22T08:45:24.716456+00:00", "status": "FAILED_OR_ABORTED"}

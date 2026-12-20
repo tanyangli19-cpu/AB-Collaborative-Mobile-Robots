@@ -1,0 +1,7 @@
+{"event": "TRIAL_START", "t": 8354.218, "utc": "2026-11-22T10:10:04.336681+00:00", "trial_id": "S2P_05", "strategy": "S2_P_FINISH", "preposition_live": true}
+{"event": "A_MISSION_START", "t": 8363.203, "utc": "2026-11-22T10:10:13.310425+00:00"}
+{"event": "A_WORK_START", "t": 8364.171, "utc": "2026-11-22T10:10:14.285256+00:00", "a_start_xy": [161.89, 525.72], "target_xy": [449.34, 277.82]}
+{"event": "A_PUSH_START", "t": 8375.031, "utc": "2026-11-22T10:10:25.151298+00:00"}
+{"event": "A_FAULT", "t": 8375.812, "utc": "2026-11-22T10:10:25.929613+00:00", "reason": "RuntimeError: B PREPOSITION BLOCKED: lift must be HOME 90 / STOP"}
+{"event": "TRIAL_ABORT", "t": 8376.015, "utc": "2026-11-22T10:10:26.128496+00:00", "stage": "A", "reason": "RuntimeError: A stage failed or B preposition fault"}
+{"event": "TRIAL_LOG_SAVED", "t": 8458.453, "utc": "2026-11-22T10:11:48.561810+00:00", "status": "FAILED_OR_ABORTED"}

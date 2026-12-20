@@ -1,0 +1,3 @@
+{"event": "EXHIBITION_START", "t": 21296.437, "utc": "2026-12-11T16:11:01.518958+00:00", "home_profile": "fast", "strategy": "SEQUENTIAL"}
+{"event": "EXHIBITION_ABORT", "t": 21297.484, "utc": "2026-12-11T16:11:02.566472+00:00", "stage": "PRECHECK", "reason": "STOP UNCONFIRMED: B; CUT MOTOR POWER"}
+{"event": "EXHIBITION_RESULT", "t": 21297.89, "utc": "2026-12-11T16:11:02.978793+00:00", "status": "FAILED", "delivery_controller_done": false, "retreat_recovered": false}

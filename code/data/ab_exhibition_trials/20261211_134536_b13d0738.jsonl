@@ -1,0 +1,7 @@
+{"event": "EXHIBITION_START", "t": 12570.281, "utc": "2026-12-11T13:45:36.425888+00:00", "home_profile": "fast", "strategy": "SIMULTANEOUS"}
+{"event": "PARALLEL_CONFIG", "t": 12571.843, "utc": "2026-12-11T13:45:37.988660+00:00", "wait_point": [380.0, 470.0], "min_ab_clearance": 260.0}
+{"event": "A_MISSION_START", "t": 12576.859, "utc": "2026-12-11T13:45:43.002540+00:00"}
+{"event": "A_WORK_START", "t": 12577.953, "utc": "2026-12-11T13:45:44.095151+00:00", "a_start_xy": [1048.63, 517.94], "target_xy": [778.22, 300.03]}
+{"event": "A_FAULT", "t": 12592.187, "utc": "2026-12-11T13:45:58.317849+00:00", "reason": "RuntimeError: PARALLEL: A/B marker missing; both STOP"}
+{"event": "EXHIBITION_ABORT", "t": 12593.203, "utc": "2026-12-11T13:45:59.338650+00:00", "stage": "A", "reason": "A incomplete; not an eligible retreat recovery"}
+{"event": "EXHIBITION_RESULT", "t": 12593.671, "utc": "2026-12-11T13:45:59.813022+00:00", "status": "FAILED", "delivery_controller_done": false, "retreat_recovered": false}

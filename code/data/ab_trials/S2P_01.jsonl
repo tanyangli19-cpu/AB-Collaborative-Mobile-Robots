@@ -1,0 +1,12 @@
+{"event": "TRIAL_START", "t": 6030.875, "utc": "2026-11-22T09:31:20.984634+00:00", "trial_id": "S2P_01", "strategy": "S2_P_FINISH", "preposition_live": true}
+{"event": "A_MISSION_START", "t": 6042.875, "utc": "2026-11-22T09:31:32.981781+00:00"}
+{"event": "A_WORK_START", "t": 6043.843, "utc": "2026-11-22T09:31:33.960354+00:00", "a_start_xy": [164.62, 578.33], "target_xy": [422.53, 304.4]}
+{"event": "A_PUSH_START", "t": 6058.687, "utc": "2026-11-22T09:31:48.806039+00:00"}
+{"event": "B_PREPOSITION_START", "t": 6058.968, "utc": "2026-11-22T09:31:49.076081+00:00", "live": true, "b_wait_point_px": [830.0, 369.0], "w": [643, 388, 55], "trigger": "A_PUSH_START"}
+{"event": "B_PREPOSITION_STEP", "t": 6059.234, "utc": "2026-11-22T09:31:49.352288+00:00", "action": "ADVANCE", "distance_px": 218.55, "heading_error_deg": 1.2, "step": 1}
+{"event": "B_PREPOSITION_STEP", "t": 6062.875, "utc": "2026-11-22T09:31:52.994860+00:00", "action": "ADVANCE", "distance_px": 173.47, "heading_error_deg": -0.5, "step": 5}
+{"event": "B_PREPOSITION_STEP", "t": 6067.781, "utc": "2026-11-22T09:31:57.898498+00:00", "action": "ADVANCE", "distance_px": 123.58, "heading_error_deg": -9.9, "step": 10}
+{"event": "B_PREPOSITION_FAULT", "t": 6069.89, "utc": "2026-11-22T09:32:00.008330+00:00", "reason": "A TOO CLOSE TO B->P CORRIDOR", "steps": 12}
+{"event": "A_FAULT", "t": 6070.531, "utc": "2026-11-22T09:32:00.636572+00:00", "reason": "RuntimeError: B PREPOSITION FAULT: check log and robot STOP"}
+{"event": "TRIAL_ABORT", "t": 6070.765, "utc": "2026-11-22T09:32:00.875381+00:00", "stage": "A", "reason": "RuntimeError: A stage failed or B preposition fault"}
+{"event": "TRIAL_LOG_SAVED", "t": 6087.828, "utc": "2026-11-22T09:32:17.946013+00:00", "status": "FAILED_OR_ABORTED"}

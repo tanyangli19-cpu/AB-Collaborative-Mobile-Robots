@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "pusher_offset_mm": 135.0,
+  "workspace": {
+    "shape": "circle",
+    "cx": 0.50625,
+    "cy": 0.543056,
+    "radius": 0.116667
+  }
+}

@@ -1,0 +1,6 @@
+{"event": "EXHIBITION_START", "t": 13584.343, "utc": "2026-12-11T14:02:30.487951+00:00", "home_profile": "fast", "strategy": "SIMULTANEOUS"}
+{"event": "PARALLEL_CONFIG", "t": 13585.875, "utc": "2026-12-11T14:02:32.017781+00:00", "wait_point": [380.0, 470.0], "min_ab_clearance": 260.0}
+{"event": "A_MISSION_START", "t": 13590.875, "utc": "2026-12-11T14:02:37.007208+00:00"}
+{"event": "A_FAULT", "t": 13611.593, "utc": "2026-12-11T14:02:57.731112+00:00", "reason": "RuntimeError: PARALLEL: A controller stopped"}
+{"event": "EXHIBITION_ABORT", "t": 13612.437, "utc": "2026-12-11T14:02:58.574442+00:00", "stage": "A", "reason": "A incomplete; not an eligible retreat recovery"}
+{"event": "EXHIBITION_RESULT", "t": 13612.875, "utc": "2026-12-11T14:02:59.007668+00:00", "status": "FAILED", "delivery_controller_done": false, "retreat_recovered": false}

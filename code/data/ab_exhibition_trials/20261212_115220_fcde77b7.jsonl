@@ -1,0 +1,8 @@
+{"event": "EXHIBITION_START", "t": 1040.328, "utc": "2026-12-12T11:52:20.467267+00:00", "home_profile": "fast", "strategy": "SIMULTANEOUS"}
+{"event": "PARALLEL_CONFIG", "t": 1042.234, "utc": "2026-12-12T11:52:22.364749+00:00", "wait_point": [380.0, 470.0], "min_ab_clearance": 260.0}
+{"event": "A_MISSION_START", "t": 1047.265, "utc": "2026-12-12T11:52:27.396248+00:00"}
+{"event": "A_WORK_START", "t": 1048.453, "utc": "2026-12-12T11:52:28.592530+00:00", "a_start_xy": [970.74, 535.22], "target_xy": [779.17, 305.87]}
+{"event": "PARALLEL_VISION_LOST", "t": 1050.078, "utc": "2026-12-12T11:52:30.211378+00:00"}
+{"event": "A_FAULT", "t": 1052.453, "utc": "2026-12-12T11:52:32.597957+00:00", "reason": "RuntimeError: PARALLEL: A/B vision recovery timeout; both STOP"}
+{"event": "EXHIBITION_ABORT", "t": 1053.312, "utc": "2026-12-12T11:52:33.457705+00:00", "stage": "A", "reason": "A incomplete; not an eligible retreat recovery"}
+{"event": "EXHIBITION_RESULT", "t": 1053.875, "utc": "2026-12-12T11:52:34.012858+00:00", "status": "FAILED", "delivery_controller_done": false, "retreat_recovered": false}

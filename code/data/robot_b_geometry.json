@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "robot": "B",
+  "aruco_id": 2,
+  "reference": "ArUco marker top direction",
+  "units": "image_pixels",
+  "camera_resolution": [
+    1280,
+    720
+  ],
+  "rotation_center_x_px": 522.7735209464469,
+  "rotation_center_y_px": 294.6252379667166,
+  "marker_forward_offset_px": -85.61603169293437,
+  "marker_right_offset_px": 19.40978297056956,
+  "marker_offset_radius_px": 87.78863569853534,
+  "rms_coordinate_error_px": 1.6012126769353703,
+  "max_point_error_px": 4.403111190729073,
+  "angle_coverage_deg": 328.6,
+  "sample_count": 24,
+  "magnet_forward_mm": 204.9614,
+  "magnet_left_mm": 22.7255,
+  "magnet_reference_servo_deg": 134,
+  "magnet_calibration_method": "frozen_frame_inverse_basis_134",
+  "magnet_calibration_samples": 3,
+  "magnet_calibration_spread_mm": [
+    0.0,
+    0.0
+  ]
+}

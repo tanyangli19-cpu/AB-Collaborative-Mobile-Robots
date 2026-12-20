@@ -1,0 +1,20 @@
+{"event": "EXHIBITION_START", "t": 15656.859, "utc": "2026-12-10T15:23:46.993807+00:00", "home_profile": "fast"}
+{"event": "A_MISSION_START", "t": 15663.078, "utc": "2026-12-10T15:23:53.204799+00:00"}
+{"event": "A_WORK_START", "t": 15664.015, "utc": "2026-12-10T15:23:54.153816+00:00", "a_start_xy": [1003.73, 533.27], "target_xy": [748.99, 304.33]}
+{"event": "A_PUSH_START", "t": 15681.625, "utc": "2026-12-10T15:24:11.759241+00:00"}
+{"event": "A_RETREAT_START", "t": 15688.531, "utc": "2026-12-10T15:24:18.661296+00:00"}
+{"event": "A_DONE", "t": 15695.796, "utc": "2026-12-10T15:24:25.925160+00:00", "reverse_pulses": 6, "reverse_progress_px": 156.85, "a_stop_confirmed": true}
+{"event": "HANDOFF_READY", "t": 15702.546, "utc": "2026-12-10T15:24:32.678103+00:00", "a_xy": [882.9930877685547, 101.80399131774902], "b_xy": [128.83449745178223, 495.30326080322266], "block_xy": [669.8836793927215, 381.07836570663096], "w_center": [648, 391], "w_radius": 84, "block_center_error_px": 24.027780813358152, "a_distance_from_w_edge_px": 288.6339795788144}
+{"event": "B_PROCESS_START", "t": 15703.046, "utc": "2026-12-10T15:24:33.186275+00:00"}
+{"event": "B_PHASE", "t": 15710.281, "utc": "2026-12-10T15:24:40.422228+00:00", "phase": "APPROACH"}
+{"event": "B_PHASE", "t": 15738.64, "utc": "2026-12-10T15:25:08.779545+00:00", "phase": "CONFIRM"}
+{"event": "B_PHASE", "t": 15739.562, "utc": "2026-12-10T15:25:09.701719+00:00", "phase": "LOWERING"}
+{"event": "B_PHASE", "t": 15742.14, "utc": "2026-12-10T15:25:12.281829+00:00", "phase": "PICKUP_CONTACT"}
+{"event": "B_PHASE", "t": 15743.156, "utc": "2026-12-10T15:25:13.293663+00:00", "phase": "MAGNETIZING"}
+{"event": "B_PHASE", "t": 15745.609, "utc": "2026-12-10T15:25:15.749909+00:00", "phase": "RAISING"}
+{"event": "B_PHASE", "t": 15749.828, "utc": "2026-12-10T15:25:19.958330+00:00", "phase": "VERIFY_PICKUP"}
+{"event": "B_PHASE", "t": 15750.64, "utc": "2026-12-10T15:25:20.781638+00:00", "phase": "VERIFY_BACK"}
+{"event": "B_FAULT", "t": 15756.968, "utc": "2026-12-10T15:25:27.098834+00:00", "reason": "VERIFY BACK LIMIT - ORIGIN NOT CLEAR", "hard_fault": false}
+{"event": "B_EXIT_INCOMPLETE", "t": 15757.218, "utc": "2026-12-10T15:25:27.356325+00:00", "reason": "VERIFY BACK LIMIT - ORIGIN NOT CLEAR"}
+{"event": "EXHIBITION_ABORT", "t": 15757.625, "utc": "2026-12-10T15:25:27.760015+00:00", "stage": "B", "reason": "B delivery incomplete"}
+{"event": "EXHIBITION_RESULT", "t": 15758.0, "utc": "2026-12-10T15:25:28.129561+00:00", "status": "FAILED", "delivery_controller_done": false, "retreat_recovered": false}

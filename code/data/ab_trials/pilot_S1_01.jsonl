@@ -1,0 +1,3 @@
+{"event": "TRIAL_START", "t": 14863.625, "utc": "2026-11-21T20:26:20.560965+00:00", "trial_id": "pilot_S1_01", "strategy": "S1"}
+{"event": "TRIAL_ABORT", "t": 14867.765, "utc": "2026-11-21T20:26:24.711325+00:00", "stage": "A", "reason": "RuntimeError: A FAILED OR DID NOT COMPLETE VERIFIED RETREAT"}
+{"event": "TRIAL_LOG_SAVED", "t": 14955.375, "utc": "2026-11-21T20:27:52.316033+00:00", "status": "FAILED_OR_ABORTED"}

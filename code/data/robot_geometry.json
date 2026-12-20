@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "reference": "ArUco marker top direction",
+  "units": "image_pixels",
+  "camera_resolution": [
+    1280,
+    720
+  ],
+  "marker_forward_offset_px": -78.62075186004921,
+  "marker_right_offset_px": 10.435513983304588,
+  "fit_rms_px": 1.6541203084971254,
+  "angle_coverage_deg": 343.9,
+  "sample_count": 30
+}

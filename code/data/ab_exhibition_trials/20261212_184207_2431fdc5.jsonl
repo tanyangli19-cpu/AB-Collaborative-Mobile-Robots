@@ -1,0 +1,4 @@
+{"event": "EXHIBITION_START", "t": 25628.187, "utc": "2026-12-12T18:42:08.328746+00:00", "home_profile": "fast", "strategy": "SEQUENTIAL"}
+{"event": "EXHIBITION_ABORT", "t": 25629.218, "utc": "2026-12-12T18:42:09.355533+00:00", "stage": "PRECHECK", "reason": "STOP UNCONFIRMED: B; CUT MOTOR POWER"}
+{"event": "STOP_UNCONFIRMED", "t": 25630.406, "utc": "2026-12-12T18:42:10.546851+00:00", "reason": "STOP UNCONFIRMED: B; CUT MOTOR POWER"}
+{"event": "EXHIBITION_RESULT", "t": 25630.406, "utc": "2026-12-12T18:42:10.546851+00:00", "status": "FAILED", "delivery_controller_done": false, "retreat_recovered": false}

@@ -1,0 +1,10 @@
+{"event": "TRIAL_START", "t": 8412.218, "utc": "2026-12-10T13:23:02.347304+00:00", "trial_id": "HOME_02", "strategy": "S1_HOME"}
+{"event": "A_MISSION_START", "t": 8420.687, "utc": "2026-12-10T13:23:10.817343+00:00"}
+{"event": "A_WORK_START", "t": 8424.437, "utc": "2026-12-10T13:23:14.576544+00:00", "a_start_xy": [1038.69, 518.81], "target_xy": [680.26, 278.96]}
+{"event": "A_WORK_START", "t": 8427.656, "utc": "2026-12-10T13:23:17.783821+00:00", "a_start_xy": [1042.08, 523.34], "target_xy": [733.65, 285.96]}
+{"event": "A_PUSH_START", "t": 8448.031, "utc": "2026-12-10T13:23:38.166772+00:00"}
+{"event": "A_RETREAT_START", "t": 8455.062, "utc": "2026-12-10T13:23:45.194611+00:00"}
+{"event": "A_FAULT", "t": 8463.562, "utc": "2026-12-10T13:23:53.693875+00:00", "reason": "CONTROLLER/RETREAT FAULT - MANUAL INSPECTION"}
+{"event": "A_EXIT_INCOMPLETE", "t": 8463.937, "utc": "2026-12-10T13:23:54.075963+00:00", "reason": "CONTROLLER/RETREAT FAULT - MANUAL INSPECTION"}
+{"event": "TRIAL_ABORT", "t": 8464.015, "utc": "2026-12-10T13:23:54.142794+00:00", "stage": "A", "reason": "RuntimeError: A FAILED OR DID NOT COMPLETE VERIFIED RETREAT"}
+{"event": "TRIAL_LOG_SAVED", "t": 8474.25, "utc": "2026-12-10T13:24:04.384835+00:00", "status": "FAILED_OR_ABORTED"}

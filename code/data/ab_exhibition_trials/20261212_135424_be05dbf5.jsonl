@@ -1,0 +1,4 @@
+{"event": "EXHIBITION_START", "t": 8365.046, "utc": "2026-12-12T13:54:25.181330+00:00", "home_profile": "fast", "strategy": "SEQUENTIAL"}
+{"event": "A_MISSION_START", "t": 8371.609, "utc": "2026-12-12T13:54:31.751722+00:00"}
+{"event": "EXHIBITION_ABORT", "t": 8388.453, "utc": "2026-12-12T13:54:48.591815+00:00", "stage": "A", "reason": "Panel STOP requested"}
+{"event": "EXHIBITION_RESULT", "t": 8388.984, "utc": "2026-12-12T13:54:49.126003+00:00", "status": "STOPPED", "delivery_controller_done": false, "retreat_recovered": false}
